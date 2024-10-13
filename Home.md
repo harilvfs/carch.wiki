@@ -50,7 +50,7 @@ You can install Carch directly from the Arch User Repository (AUR):
 
 1. **Using an AUR helper like `yay` or `paru`:**
    ```bash
-   yay -S carch
+   paru -S carch
    ```
 
 2. **Manual AUR installation:**

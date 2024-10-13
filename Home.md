@@ -49,11 +49,12 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 You can install Carch directly from the Arch User Repository (AUR):
 
 1. **Using an AUR helper like `yay` or `paru`:**
-   <pre><code>yay -S carch</code></pre>
+   ```bash
+   yay -S carch
+   ```
 
 2. **Manual AUR installation:**
-   <pre><code>
-   git clone https://aur.archlinux.org/carch.git
+   <pre><code>git clone https://aur.archlinux.org/carch.git
    cd carch
    makepkg -si
    </code></pre>
@@ -63,8 +64,7 @@ You can install Carch directly from the Arch User Repository (AUR):
 To install Carch from the GitHub repository:
 
 1. **Clone the repository:**
-   <pre><code>
-   git clone https://github.com/harilvfs/carch.git
+   <pre><code>git clone https://github.com/harilvfs/carch.git
    cd carch
    </code></pre>
 

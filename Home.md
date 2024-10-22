@@ -1,3 +1,6 @@
+
+![carchp](https://github.com/user-attachments/assets/3f8cd894-8ca2-4167-a25d-0019e782d98b)
+![carchp1](https://github.com/user-attachments/assets/bb2b1980-21dc-42bb-b1c0-903d4f0750b8)
 # Carch Wiki
 
 Welcome to the Carch wiki! Carch is a Bash-based Linux project aimed at automating and simplifying the setup process for Arch Linux users. It provides scripts for configuring various system components, such as window managers, package installations, theming, and more. The project features a text-based user interface (TUI) to enhance the user experience during the setup process.

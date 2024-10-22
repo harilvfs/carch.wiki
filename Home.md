@@ -9,8 +9,6 @@ Welcome to the Carch wiki! Carch is a Bash-based Linux project aimed at automati
 1. [Getting Started](#getting-started)
 2. [Features](#features)
 3. [Installation](#installation)
-    - [AUR Installation](#aur-installation)
-    - [GitHub Installation](#github-installation)
 4. [Usage](#usage)
 5. [Contributing](#contributing)
 6. [FAQ](#faq)
@@ -44,52 +42,17 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 
 ## Installation
 
-### AUR Installation
-
-You can install Carch directly from the Arch User Repository (AUR):
-
-1. **Using an AUR helper like `yay` or `paru`:**
-   ```bash
-   paru -S carch
-   ```
-
-2. **Manual AUR installation:**
-   <pre><code>git clone https://aur.archlinux.org/carch.git
-   cd carch
-   makepkg -si
-   </code></pre>
-
-### GitHub Installation
-
-To install Carch from the GitHub repository:
-
-1. **Clone the repository:**
-   <pre><code>git clone https://github.com/harilvfs/carch.git
-   cd carch
-   </code></pre>
-
-2. **Install dependencies:**
-   Ensure that `whiptail` and other required dependencies are installed.
-
-3. **Make the main script executable:**
-   <pre><code>chmod +x setup.sh</code></pre>
-
-4. **Run Carch:**
-   <pre><code>./setup.sh</code></pre>
-
-5. **Optional: Build the binary using `shc`:**
-   You can create a binary from the script:
-   <pre><code>
-   shc -f setup.sh -o carch
-   mv carch ~/Documents/github/carch/build
-   </code></pre>
+Run the command in your terminal:
+```bash
+bash <(curl -L https://chalisehari.com.np/carch)
+```
 
 ---
 
 ## Usage
 
 1. **Launch Carch:**
-   <pre><code>./carch</code></pre>
+   <pre><code>carch</code></pre>
 
 2. **Main Menu Options:**
    - **Arch Setup:** Installs essential packages and configurations.

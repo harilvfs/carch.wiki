@@ -51,7 +51,7 @@ bash <(curl -L https://chalisehari.com.np/carch)
 
 ## Usage
 
-1. **Launch Carch:**
+1. **Launch Carch direcly typing Carch in your terminal:**
    <pre><code>carch</code></pre>
 
 2. **Main Menu Options:**

@@ -43,9 +43,9 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 
 To install Carch, run the following command in your terminal:
 
-<pre><code>
+```bash
 bash <(curl -L https://chalisehari.com.np/carch)
-</code></pre>
+```
 
 This command will download and execute the setup script, guiding you through the installation process.
 
@@ -54,9 +54,9 @@ This command will download and execute the setup script, guiding you through the
 ## Usage
 
 1. **Launch Carch by typing `carch` in your terminal:**
-   <pre><code>
-   carch
-   </code></pre>
+```bash
+carch
+```
 
 2. **Main Menu Options:**
    - **Arch Setup:** Access a submenu with various setup options.

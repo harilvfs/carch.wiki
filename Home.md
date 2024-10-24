@@ -1,6 +1,3 @@
-
-![carchp](https://github.com/user-attachments/assets/3f8cd894-8ca2-4167-a25d-0019e782d98b)
-
 # Carch Wiki
 
 Welcome to the Carch wiki! Carch is a Bash-based Linux project aimed at automating and simplifying the setup process for Arch Linux users. It provides scripts for configuring various system components, such as window managers, package installations, theming, and more. The project features a text-based user interface (TUI) to enhance the user experience during the setup process.
@@ -38,38 +35,49 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 - **Hyprland Setup Script:** Guides you through setting up and configuring Hyprland in a step-by-step manner.
 - **Theming and Icon Setup:** Installs and configures themes and icons based on the user's environment (X11 or Wayland).
 - **Package Installation:** Provides categorized scripts for different types of software (communication tools, browsers, editing software, etc.).
-- **AUR Support:** Includes scripts for setting up AUR helpers like `Paru` and `Yay`.
 - **Extensible Design:** Users can easily add or modify scripts to customize their setup.
 
 ---
 
 ## Installation
 
-Run the command in your terminal:
-```bash
+To install Carch, run the following command in your terminal:
+
+<pre><code>
 bash <(curl -L https://chalisehari.com.np/carch)
-```
+</code></pre>
+
+This command will download and execute the setup script, guiding you through the installation process.
 
 ---
 
 ## Usage
 
-1. **Launch Carch direcly typing Carch in your terminal:**
-   <pre><code>carch</code></pre>
+1. **Launch Carch by typing `carch` in your terminal:**
+   <pre><code>
+   carch
+   </code></pre>
 
 2. **Main Menu Options:**
-   - **Arch Setup:** Installs essential packages and configurations.
-   - **Hyprland Setup:** Guides you through setting up Hyprland, with prompts and progress indicators.
-   - **Theme and Icon Setup:** Installs and configures themes based on your display server environment.
-   - **Help & Information:** Displays helpful information in a simple, easy-to-read format.
+   - **Arch Setup:** Access a submenu with various setup options.
+   - **Help:** Displays helpful information in a simple, easy-to-read format.
    - **Exit:** Exits the application.
 
-3. **Navigating the TUI:**
+3. **Arch Setup Submenu Options:**
+   - **Install Essential Packages:** Installs the core packages required for your setup.
+   - **Hyprland Setup:** Guides you through setting up Hyprland, with prompts and progress indicators.
+   - **Theming and Icon Setup:** Installs and configures themes based on your display server environment.
+   - **Communication Tools:** Installs essential communication applications.
+   - **Browsers:** Provides options to install web browsers.
+   - **Editing Software:** Installs various editing tools.
+   - **Other Utilities:** Includes additional utility scripts.
+
+4. **Navigating the TUI:**
    - Use arrow keys to navigate.
    - Press Enter to select an option.
    - Follow on-screen instructions for further steps.
 
-4. **Running Scripts Directly:**
+5. **Running Scripts Directly:**
    You can run specific scripts for tasks like package installation or theming directly from the TUI while keeping the main interface open.
 
 ---
@@ -83,7 +91,7 @@ Contributions are welcome! To contribute:
 3. **Submit a pull request** once your changes are ready for review.
 
 For bug reports or feature suggestions, please open an issue on the [GitHub repository](https://github.com/harilvfs/carch/issues).
-For Constributing guide [Check out constributing.md](https://github.com/harilvfs/carch/blob/main/.github/CONTRIBUTING.md)
+For the contributing guide, [check out contributing.md](https://github.com/harilvfs/carch/blob/main/.github/CONTRIBUTING.md).
 
 ---
 

@@ -114,4 +114,4 @@ Carch is licensed under the [Apache License 2.0](https://www.apache.org/licenses
 
 ---
 
-![carchp1](https://github.com/user-attachments/assets/bb2b1980-21dc-42bb-b1c0-903d4f0750b8)
+![carchp1](https://github.com/harilvfs/carch/blob/main/preview/carch.gif)

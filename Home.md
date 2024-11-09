@@ -1,6 +1,8 @@
 # Carch Wiki
 
-Welcome to the Carch wiki! Carch is a Bash-based Linux project aimed at automating and simplifying the setup process for Arch Linux users. It provides scripts for configuring various system components, such as window managers, package installations, theming, and more. The project features a text-based user interface (TUI) to enhance the user experience during the setup process.
+Welcome to the Carch wiki! Carch is a Bash-based Linux project aimed at automating and simplifying the setup process for Arch Linux users. It provides scripts for configuring various system components, such as window managers, package installations, theming, and more. The project features a modern, text-based user interface (TUI) using gum and figlet to create a visually appealing experience during setup.
+
+![carchp1](https://github.com/harilvfs/carch/blob/main/preview/carch.gif)
 
 ---
 
@@ -24,18 +26,30 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 
 - Arch Linux or an Arch-based distribution
 - Bash
-- `whiptail` (for dialog-based interfaces)
+- gum (for enhanced menu interaction)
+- figlet (for stylized text headers)
 
 ---
 
 ## Features
 
-- **Automated Arch Setup:** Simplifies the initial Arch Linux setup by providing scripts for installing essential packages, configuring window managers, and more.
-- **Text-Based User Interface (TUI):** Uses `whiptail` for a simple, interactive setup process.
-- **Hyprland Setup Script:** Guides you through setting up and configuring Hyprland in a step-by-step manner.
-- **Theming and Icon Setup:** Installs and configures themes and icons based on the user's environment (X11 or Wayland).
-- **Package Installation:** Provides categorized scripts for different types of software (communication tools, browsers, editing software, etc.).
-- **Extensible Design:** Users can easily add or modify scripts to customize their setup.
+#### Automated Arch Setup
+- Simplifies the initial Arch Linux setup by providing scripts for installing essential packages, configuring window managers, and more.
+
+#### Enhanced Text-Based User Interface
+- Utilizes gum for a smoother, modern TUI experience and figlet for clear, stylized headers in menus.
+
+#### Hyprland Setup Script
+- Guides you through setting up and configuring Hyprland in a step-by-step manner.
+
+#### Theming and Icon Setup
+- Installs and configures themes and icons based on the user's environment (X11 or Wayland).
+
+#### Package Installation
+- Provides categorized scripts for different types of software (communication tools, browsers, editing software, etc.).
+
+#### Extensible Design
+- Users can easily add or modify scripts to customize their setup.
 
 ---
 
@@ -73,9 +87,8 @@ carch
    - **Other Utilities:** Includes additional utility scripts.
 
 4. **Navigating the TUI:**
-   - Use arrow keys to navigate.
-   - Press Enter to select an option.
-   - Follow on-screen instructions for further steps.
+   - Use the menu powered by gum for smooth navigation.
+   - Select options with Enter, and follow on-screen instructions for further steps.
 
 5. **Running Scripts Directly:**
    You can run specific scripts for tasks like package installation or theming directly from the TUI while keeping the main interface open.
@@ -114,4 +127,5 @@ Carch is licensed under the [Apache License 2.0](https://www.apache.org/licenses
 
 ---
 
-![carchp1](https://github.com/harilvfs/carch/blob/main/preview/carch.gif)
+
+

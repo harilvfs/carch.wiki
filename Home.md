@@ -30,6 +30,7 @@ Carch is designed to make setting up Arch Linux easier by automating common task
 - Bash
 - gum (for enhanced menu interaction)
 - figlet (for stylized text headers)
+- python (for GTK)
 
 ---
 

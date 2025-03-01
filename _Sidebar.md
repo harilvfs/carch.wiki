@@ -4,4 +4,4 @@
 </div>
 
 <h2 align="center"> Carch Wiki </h2>
-<h2 align="center"> Migrated to <a href="https://carch-org.github.io/wiki/">Carch Wiki</a> </h2>
+<h2 align="center"> Migrated to <a href="https://carch-org.github.io/docs/">Carch Wiki</a> </h2>
